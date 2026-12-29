@@ -7,7 +7,7 @@ project(
 vapi_dir = join_paths(meson.current_source_dir(), 'vapi')
 add_project_arguments(['--vapidir', vapi_dir], language: 'vala')
 
-gettext_name = 'com.oculusdesktop.settings.' + meson.project_name()
+gettext_name = 'org.orbylis.settings.' + meson.project_name()
 gnome = import('gnome')
 i18n = import('i18n')
 

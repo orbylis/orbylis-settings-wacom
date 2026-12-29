@@ -1,19 +1,19 @@
-* Sat Dec 26 2026 Oculus Desktop <noreply@oculus-desktop.invalid> - 27.0-5
+* Sat Dec 26 2026 Orbylis Desktop <noreply@orbylis-desktop.invalid> - 27.0-5
 - test: give the Wacom cases an empty cache and close their windows
 
-* Fri Dec 25 2026 Oculus Desktop <noreply@oculus-desktop.invalid> - 27.0-4
+* Fri Dec 25 2026 Orbylis Desktop <noreply@orbylis-desktop.invalid> - 27.0-4
 - ci: release from a green main
 - test: cover remembered styli and the pen and tablet settings; run tests in CI
 
-* Fri Dec 25 2026 Oculus Desktop <noreply@oculus-desktop.invalid> - 27.0-3
+* Fri Dec 25 2026 Orbylis Desktop <noreply@orbylis-desktop.invalid> - 27.0-3
 - Describe every settings page
 
-* Wed Dec 09 2026 Oculus Desktop <noreply@oculus-desktop.invalid> - 27.0-2
+* Wed Dec 09 2026 Orbylis Desktop <noreply@orbylis-desktop.invalid> - 27.0-2
 - Merge upstream elementary changes of 2026-12-09: drop X11 support
 
-* Sat Dec 05 2026 Oculus Desktop <noreply@oculus-desktop.invalid> - 27.0-1
-- Oculus Desktop 27.0: version and tag 27.0-1 (upstream base 8.0.2); app IDs are com.oculusdesktop.*
+* Sat Dec 05 2026 Orbylis Desktop <noreply@orbylis-desktop.invalid> - 27.0-1
+- Orbylis Desktop 27.0: version and tag 27.0-1 (upstream base 8.0.2); app IDs are org.orbylis.*
 
-* Thu Dec 03 2026 Oculus Desktop <noreply@oculus-desktop.invalid> - 8.0.2-1
+* Thu Dec 03 2026 Orbylis Desktop <noreply@orbylis-desktop.invalid> - 8.0.2-1
 - Initial package from tag 8.0.2
 

@@ -115,7 +115,7 @@ void test_pen_without_serial () {
 
 /* A damaged cache is passed over, entry by entry */
 void test_damaged_cache () {
-    var dir = Path.build_filename (cache, "com.oculusdesktop.settings", "wacom");
+    var dir = Path.build_filename (cache, "org.orbylis.settings", "wacom");
     try {
         FileUtils.set_contents (Path.build_filename (dir, "tools"),
             "[zz]\nID=802\n[aa]\nID=zz\n[bb]\nOther=1\n[cc]\nID=802\n");
@@ -180,11 +180,11 @@ void remove_tree (string path) {
 /* The folder the tool map keeps its files in: empty at the start of each case. GLib remembers the cache folder, so
  * that one stays for the run */
 void set_up (void* fixture) {
-    DirUtils.create_with_parents (Path.build_filename (cache, "com.oculusdesktop.settings", "wacom"), 0700);
+    DirUtils.create_with_parents (Path.build_filename (cache, "org.orbylis.settings", "wacom"), 0700);
 }
 
 void tear_down (void* fixture) {
-    remove_tree (Path.build_filename (cache, "com.oculusdesktop.settings"));
+    remove_tree (Path.build_filename (cache, "org.orbylis.settings"));
 }
 
 void tear_down_page (void* fixture) {
@@ -345,7 +345,7 @@ int main (string[] args) {
 
         Adw.init ();
         // The stylus view hangs its test dialog off the application's window
-        var app = new Gtk.Application ("com.oculusdesktop.settings.wacom.Test", ApplicationFlags.NON_UNIQUE);
+        var app = new Gtk.Application ("org.orbylis.settings.wacom.Test", ApplicationFlags.NON_UNIQUE);
         try {
             app.register ();
         } catch (Error e) {
