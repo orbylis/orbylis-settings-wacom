@@ -19,13 +19,13 @@ BuildRequires:  git
 BuildRequires:  pkgconfig(gio-2.0)
 BuildRequires:  pkgconfig(glib-2.0)
 BuildRequires:  pkgconfig(gobject-2.0)
-BuildRequires:  pkgconfig(granite-7)
+BuildRequires:  pkgconfig(granite-9)
 BuildRequires:  pkgconfig(gtk4)
 BuildRequires:  pkgconfig(gtk4-wayland)
 BuildRequires:  pkgconfig(gudev-1.0)
 BuildRequires:  pkgconfig(libadwaita-1)
 BuildRequires:  pkgconfig(libwacom)
-BuildRequires:  pkgconfig(switchboard-3)
+BuildRequires:  pkgconfig(orbylissettings)
 Requires:       libwacom
 
 BuildRequires:  dbus-daemon
@@ -55,7 +55,7 @@ xvfb-run -a -s '-screen 0 1280x800x24' dbus-run-session -- meson test -C %{_vpat
 
 %files -f org.orbylis.settings.wacom.lang
 %license COPYING
-%{_libdir}/switchboard-3/
+%{_libdir}/orbylissettings/
 %{_metainfodir}/org.orbylis.settings.wacom.metainfo.xml
 
 %changelog

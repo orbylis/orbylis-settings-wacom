@@ -30,7 +30,7 @@ public class Wacom.Plug : Switchboard.Plug {
             var headerbar = new Adw.HeaderBar () {
                 show_title = false
             };
-            headerbar.add_css_class (Granite.STYLE_CLASS_FLAT);
+            headerbar.add_css_class ("flat");
 
             var main_page = new MainPage () {
                 vexpand = true

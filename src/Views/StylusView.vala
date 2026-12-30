@@ -54,7 +54,7 @@ public class Wacom.StylusView : Gtk.Box {
             hexpand = true,
             vexpand = true
         };
-        test_area.add_css_class (Granite.STYLE_CLASS_FRAME);
+        test_area.add_css_class ("frame");
 
         var test_dialog = new Granite.Dialog () {
             default_width = 500,

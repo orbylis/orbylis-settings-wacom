@@ -8,7 +8,7 @@
 You'll need the following dependencies:
 
 * libadwaita-1-dev
-* libswitchboard-3-dev
+* liborbylissettings-dev
 * libgranite-7-dev
 * libwacom-dev
 * libgudev-1.0-dev
